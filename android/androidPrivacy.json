@@ -1,0 +1,29 @@
+{
+  "version": "1",
+  "prompt": "none",
+  "title": "服务协议和隐私政策",
+  "message": "索隆桌宠把 API Key 只保存在这台手机上。对话内容会发给你填写的 AI 服务。",
+  "buttonAccept": "同意",
+  "buttonRefuse": "暂不同意",
+  "hrefLoader": "system",
+  "backToExit": "false",
+  "second": {
+    "title": "确认提示",
+    "message": "需要先同意才能继续使用。",
+    "buttonAccept": "同意并继续",
+    "buttonRefuse": "退出应用"
+  },
+  "disagreeMode": {
+    "support": false,
+    "loadNativePlugins": false,
+    "visitorEntry": false,
+    "showAlways": false
+  },
+  "styles": {
+    "backgroundColor": "#1b2226",
+    "borderRadius": "8px",
+    "title": { "color": "#ece7d9" },
+    "buttonAccept": { "color": "#10170f", "backgroundColor": "#93c27c" },
+    "buttonRefuse": { "color": "#8b9a95" }
+  }
+}

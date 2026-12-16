@@ -1,0 +1,15 @@
+{
+  "ai": {
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "api_key": "在这里填你的 API Key",
+    "temperature": 0.85,
+    "max_tokens": 300,
+    "timeout": 45,
+    "tts": true
+  },
+  "pet": {
+    "random_actions": true
+  }
+}

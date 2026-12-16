@@ -1,0 +1,10 @@
+export type ShowPet = () => void
+export type HidePet = () => void
+export type PlayAction = (name : string) => void
+export type SetTalking = (on : boolean) => void
+export type SetRandomEnabled = (on : boolean) => void
+export type GetRandomEnabled = () => boolean
+export type CanOverlay = () => boolean
+export type OpenOverlaySettings = () => void
+export type IsShowing = () => boolean
+export type GetLastError = () => string

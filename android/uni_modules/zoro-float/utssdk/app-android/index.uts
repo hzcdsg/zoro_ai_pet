@@ -1,0 +1,68 @@
+import { UTSAndroid } from 'io.dcloud.uts'
+
+export function showPet() : void {
+	const context = UTSAndroid.getAppContext()
+	if (context != null) {
+		PetFloat.show(context)
+	}
+}
+
+export function hidePet() : void {
+	const context = UTSAndroid.getAppContext()
+	if (context != null) {
+		PetFloat.hide(context)
+	}
+}
+
+export function playAction(name : string) : void {
+	const context = UTSAndroid.getAppContext()
+	if (context != null) {
+		PetFloat.play(context, name)
+	}
+}
+
+export function setTalking(on : boolean) : void {
+	PetFloat.setTalking(on)
+}
+
+export function setRandomEnabled(on : boolean) : void {
+	const context = UTSAndroid.getAppContext()
+	if (context != null) {
+		PetFloat.setRandomEnabled(context, on)
+	}
+}
+
+export function getRandomEnabled() : boolean {
+	const context = UTSAndroid.getAppContext()
+	if (context == null) {
+		return true
+	}
+	return PetFloat.getRandomEnabled(context)
+}
+
+export function canOverlay() : boolean {
+	const context = UTSAndroid.getAppContext()
+	if (context == null) {
+		return false
+	}
+	return PetFloat.canDraw(context)
+}
+
+export function openOverlaySettings() : void {
+	const context = UTSAndroid.getAppContext()
+	if (context != null) {
+		PetFloat.openOverlaySettings(context)
+	}
+}
+
+export function isPetShowing() : boolean {
+	return PetFloat.isShowing()
+}
+
+export function getLastError() : string {
+	const context = UTSAndroid.getAppContext()
+	if (context == null) {
+		return ''
+	}
+	return PetFloat.getLastError(context)
+}

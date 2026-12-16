@@ -1,0 +1,45 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "索隆桌宠",
+        "navigationBarBackgroundColor": "#121618",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#121618",
+        "app-plus": { "bounce": "none" }
+      }
+    },
+    {
+      "path": "pages/chat/chat",
+      "style": {
+        "navigationBarTitleText": "和索隆聊天",
+        "navigationBarBackgroundColor": "#1b2226",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#121618",
+        "app-plus": {
+          "bounce": "none",
+          "softinputMode": "adjustResize"
+        }
+      }
+    },
+    {
+      "path": "pages/settings/settings",
+      "style": {
+        "navigationBarTitleText": "AI 设置",
+        "navigationBarBackgroundColor": "#121618",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#121618",
+        "app-plus": { "bounce": "none" }
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "索隆桌宠",
+    "navigationBarBackgroundColor": "#121618",
+    "backgroundColor": "#121618",
+    "backgroundColorTop": "#121618",
+    "backgroundColorBottom": "#121618"
+  }
+}

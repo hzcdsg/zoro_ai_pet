@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.venv/
+config.json
+
+# ---- 以下为上传 GitHub 前追加 ----
+# 本机 AI 配置、密钥
+config.json
+.env
+# 安卓插件的 config.json 只是普通插件配置（minSdkVersion/dependencies），保留
+!android/uni_modules/**/config.json
+# 安卓打包产物、证书、APK
+android/unpackage/
+android/.hbuilderx/
+*.apk
+*.keystore
+*.jks
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# 系统
+.DS_Store
+Thumbs.db
+# 调试截图（约 333 MB），暂不上传
+docs/preview_new/
