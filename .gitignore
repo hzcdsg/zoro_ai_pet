@@ -26,3 +26,9 @@ venv/
 Thumbs.db
 # 调试截图（约 333 MB），暂不上传
 docs/preview_new/
+# Blender 自动备份和历史版本不上传
+*.blend1
+*.blend2
+*before_*
+*.pre-*.blend
+_trial_vB.blend
